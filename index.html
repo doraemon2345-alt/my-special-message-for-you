@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For You ❤️</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  color: white;
+  text-align: center;
+}
+
+.slide {
+  display: none;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.active {
+  display: flex;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  background: white;
+  color: #ff4b5c;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+h1 {
+  font-size: 2.5rem;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="slide active">
+<h1>Hey ❤️</h1>
+<p>I made this just for you...</p>
+<button onclick="next()">Next</button>
+</div>
+
+<div class="slide">
+<h1>Do you know? 🥺</h1>
+<p>You are really special to me 💖</p>
+<button onclick="next()">Next</button>
+</div>
+
+<div class="slide">
+<h1>Every Moment ✨</h1>
+<p>Talking to you makes my day better 😌</p>
+<button onclick="next()">Next</button>
+</div>
+
+<div class="slide">
+<h1>Truth ❤️</h1>
+<p>I care about you more than you think 💕</p>
+<button onclick="next()">Next</button>
+</div>
+
+<div class="slide">
+<h1>Little Confession 😳</h1>
+<p>I think I like you...</p>
+<button onclick="next()">Next</button>
+</div>
+
+<div class="slide">
+<h1>Future 💍</h1>
+<p>I want you in my life always 💖</p>
+<button onclick="next()">Next</button>
+</div>
+
+<div class="slide">
+<h1>Final ❤️</h1>
+<p>Will you stay with me forever? 🥺</p>
+<button onclick="restart()">Again</button>
+</div>
+
+<script>
+let i = 0;
+let slides = document.querySelectorAll(".slide");
+
+function next(){
+  slides[i].classList.remove("active");
+  i++;
+  slides[i].classList.add("active");
+}
+
+function restart(){
+  slides[i].classList.remove("active");
+  i = 0;
+  slides[i].classList.add("active");
+}
+</script>
+
+</body>
+</html>
